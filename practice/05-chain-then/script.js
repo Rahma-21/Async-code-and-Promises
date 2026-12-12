@@ -15,3 +15,14 @@ function getNumber() {
 }
 
 // your code
+getNumber().then((num)=>{
+  return num * 2;
+})
+.then((num)=> {
+  return num + 1;
+})
+.then((num)=> console.log(`Result: ${num}`));
+
+
+
+// getNumber()

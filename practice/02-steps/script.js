@@ -14,3 +14,20 @@
 // Done
 
 // your code
+// console.log("Step 1");
+// setTimeout(() => console.log("Step 2"),100 );
+// setTimeout(()=>console.log("Step 3") ,100);
+// setTimeout(() => console.log("Done"),100)
+
+setTimeout(()=> {
+    console.log("Step 1");
+    setTimeout(() =>{
+    console.log("Step 2");
+     setTimeout(() => {
+        console.log('Done')
+     })
+    })
+})
+
+// setInterval(() => console.log("Welcome :)"),1000)
+// setInterval(()=> console.log('Hello'),1100)

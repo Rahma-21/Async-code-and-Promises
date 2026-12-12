@@ -18,3 +18,33 @@ function delay(ms) {
 }
 
 // your code
+console.log("Red");
+
+delay(300)
+  .then(()=> {
+    console.log("Yellow");
+    return delay(300);
+  })
+  .then(()=> {
+    console.log("Green");
+    return delay(300);
+  })
+
+
+
+  
+
+   //   delay(300).then(()=> {
+  //   console.log("Yellow");
+
+  //   return delay(300)
+  //   .then(()=>{
+  //     console.log("Green");
+
+  //     return delay(300)
+  //     .then(()=> {
+  //       console.log("Blue")
+  //     })
+
+  //   })
+  // })

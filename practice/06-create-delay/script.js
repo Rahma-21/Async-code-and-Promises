@@ -10,3 +10,11 @@
 // Done
 
 // your code
+function delay(ms){
+    return new Promise((res)=>{
+     setTimeout((res),ms);
+     
+    });
+}
+console.log("wait")
+delay(300).then(()=> console.log("Done"))

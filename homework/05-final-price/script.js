@@ -15,3 +15,13 @@ function getPrice() {
 }
 
 // your code
+getPrice()
+  .then((takeOff)=> {
+    return takeOff * 0.9;
+  })
+  .then((delivery)=> {
+    return delivery + 15;
+  })
+  .then((t)=> {
+    console.log("Total:",t)
+  })
